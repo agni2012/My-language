@@ -1,5 +1,5 @@
 # My-language
-Language I made, with the help of this thing (computer).
+Language I made, with the help of this thing (computer). It was meant to be as efficient as possible, and I think its like 2 times better that english, but I dont know
 
 
 
